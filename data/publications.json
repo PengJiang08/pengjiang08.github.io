@@ -1,0 +1,34 @@
+[
+  {
+    "title": "MTTSA: Magnetic Transport-related Tensor Symmetry Analyzer (v0.2.0)",
+    "authors": "Peng Jiang",
+    "venue": "Open-source Python package (PyPI & GitHub)",
+    "year": 2026,
+    "topics": ["Software", "Magnetic Symmetry"],
+    "code": "https://github.com/PengJiang08/mttsa"
+  },
+  {
+    "title": "Giant Spin Splitting and Anisotropic Spin Polarization in 2D Altermagnet Cr2O",
+    "authors": "Xiuli Zhang, Peng Jiang, Liang-Yan Xu, Leya Wang, Linlin Liu, Hong-Mei Huang, Tengfei Cao, and Yan-Ling Li",
+    "venue": "Nano Letters 25, 16547–16553",
+    "year": 2025,
+    "topics": ["Altermagnetism", "2D Magnetism", "Spintronics"],
+    "doi": "https://doi.org/10.1021/acs.nanolett.5c04779"
+  },
+  {
+    "title": "Strain-tunable magnetic phase transition and magnetocaloric effect in the CrS2 monolayer with bipolar magnetic semiconducting characteristics",
+    "authors": "Liang-Yan Xu, Peng Jiang, Linlin Liu, Hong-Mei Huang, and Yan-Ling Li",
+    "venue": "Physical Review B 111, 205407",
+    "year": 2025,
+    "topics": ["2D Magnetism", "Altermagnetism", "Spintronics"],
+    "doi": "https://doi.org/10.1103/physrevb.111.205407"
+  },
+  {
+    "title": "Emerging two-dimensional half-metal with high Curie temperature and strain-tunable altermagnetism",
+    "authors": "Fen-Fen Huang, Peng Jiang, Xiaohong Zheng, Hong-Mei Huang, and Yan-Ling Li",
+    "venue": "Physical Review B 110, 174429",
+    "year": 2024,
+    "topics": ["Altermagnetism", "2D Magnetism", "Spintronics"],
+    "doi": "https://doi.org/10.1103/physrevb.110.174429"
+  }
+]

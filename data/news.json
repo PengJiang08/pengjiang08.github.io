@@ -1,0 +1,20 @@
+[
+  {
+    "date": "2026-12",
+    "title": "MTTSA v0.2.0 released on PyPI & GitHub",
+    "summary": "Upgraded with the complete 122 Bilbao magnetic point-group table, 23 linear/nonlinear transport and photovoltaic tensors (including T-even/T-odd BPV/BSPV and INH/Drude channels), and SVD-accelerated symmetry analysis.",
+    "url": "https://pypi.org/project/mttsa/0.2.0/"
+  },
+  {
+    "date": "2025",
+    "title": "First-author paper in Nano Letters",
+    "summary": "Congratulations to graduate student Xiuli Zhang on publishing 'Giant Spin Splitting and Anisotropic Spin Polarization in 2D Altermagnet Cr2O' in Nano Letters!",
+    "url": "https://doi.org/10.1021/acs.nanolett.5c04779"
+  },
+  {
+    "date": "2025",
+    "title": "First-author papers in Physical Review B",
+    "summary": "Congratulations to graduate students Liang-Yan Xu, Siyi Xiong, and Dabao Zha on their first-author publications in Physical Review B!",
+    "url": "https://doi.org/10.1103/physrevb.111.205407"
+  }
+]
